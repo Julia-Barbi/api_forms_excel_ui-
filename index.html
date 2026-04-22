@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback - Loja de Bicicletas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #009c3b, #ffdf00, #002776);
+      color: #333;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      text-align: center;
+      color: #009c3b;
+    }
+
+    .app-preview {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      margin-bottom: 20px;
+    }
+
+    .app-preview img {
+      width: 120px;
+      border-radius: 10px;
+      transition: transform 0.2s;
+    }
+
+    .app-preview img:hover {
+      transform: scale(1.05);
+    }
+
+    .question {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .options {
+      display: grid;
+      gap: 10px;
+    }
+
+    .option {
+      padding: 15px;
+      border-radius: 10px;
+      border: 2px solid #ccc;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .option:hover {
+      border-color: #009c3b;
+      background: #f0fff4;
+    }
+
+    input[type="radio"] {
+      display: none;
+    }
+
+    input[type="radio"]:checked + .option {
+      border-color: #002776;
+      background: #e6f0ff;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #009c3b;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #007a2f;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>🚴 Feedback do App</h1>
+
+  <!-- IMAGENS DO APP -->
+  <div class="app-preview">
+    <img src="https://via.placeholder.com/120x200?text=Home">
+    <img src="https://via.placeholder.com/120x200?text=Produtos">
+    <img src="https://via.placeholder.com/120x200?text=Carrinho">
+  </div>
+
+  <!-- PERGUNTA -->
+  <div class="question">
+    Você indicaria o aplicativo para outra pessoa?
+  </div>
+
+  <form>
+    <div class="options">
+
+      <label>
+        <input type="radio" name="indicacao" value="sim">
+        <div class="option">✅ Sim</div>
+      </label>
+
+      <label>
+        <input type="radio" name="indicacao" value="nao">
+        <div class="option">❌ Não indicaria</div>
+      </label>
+
+      <label>
+        <input type="radio" name="indicacao" value="ressalvas">
+        <div class="option">⚠️ Indicaria, mas com ressalvas</div>
+      </label>
+
+      <label>
+        <input type="radio" name="indicacao" value="mudancas">
+        <div class="option">🛠️ Indicaria depois de implementar mudanças</div>
+      </label>
+
+    </div>
+
+    <button type="submit">Enviar Feedback</button>
+  </form>
+
+</div>
+
+</body>
+</html>
